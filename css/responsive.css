@@ -1,0 +1,22 @@
+/* responsive overrides shared across pages */
+@media (max-width: 1024px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr) !important; }
+  .dash-grid { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 768px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr) !important; }
+  .cat-grid { grid-template-columns: 1fr 1fr !important; }
+  .feature-grid { grid-template-columns: 1fr 1fr !important; }
+  .steps { grid-template-columns: 1fr !important; }
+  .quiz-layout { grid-template-columns: 1fr !important; }
+  .results-grid { grid-template-columns: repeat(2, 1fr) !important; }
+  .review-actions { flex-direction: column !important; }
+  .review-actions .btn { width: 100%; }
+  .filter-row { flex-direction: column !important; align-items: stretch !important; }
+}
+@media (max-width: 480px) {
+  .cat-grid { grid-template-columns: 1fr !important; }
+  .feature-grid { grid-template-columns: 1fr !important; }
+  .stats-grid { grid-template-columns: 1fr 1fr !important; }
+  .nav-cta .btn-primary { display: none; }
+}
